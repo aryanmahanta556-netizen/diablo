@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653463010104",
+    "project_id": "gen-lang-client-0784488461",
+    "storage_bucket": "gen-lang-client-0784488461.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653463010104:android:fca450f1da1b0ab1051fcd",
+        "android_client_info": {
+          "package_name": "com.aistudio.diablo.kxmpvq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNfMAd_I1MnU3vB4Ibh8JTqEe4_H-xNIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
