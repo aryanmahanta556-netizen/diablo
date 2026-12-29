@@ -1,0 +1,6 @@
+{
+  "name": "DIABLO",
+  "description": "Personal AI assistant with animated Jarvis-style core, streaming Gemini chat, voice mode, document generation, AI image editing, and encrypted local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

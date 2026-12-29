@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DIABLO</string>
+    <string name="widget_description">Tap to launch DIABLO voice listening or open chat.</string>
+    <string name="widget_subtitle">Tap mic to speak</string>
+    <string name="widget_listen_desc">Start DIABLO voice listening</string>
+    <string name="tile_label">DIABLO Listen</string>
+    <string name="notification_listener_label">DIABLO Notification Reader</string>
+    <string name="tab_assistant">Assistant</string>
+    <string name="tab_documents">Documents</string>
+    <string name="tab_images">Images</string>
+    <string name="tab_memory">Memory</string>
+    <string name="tab_settings">Settings</string>
+    <string name="lock_title">DIABLO LOCKED</string>
+    <string name="lock_subtitle">Authenticate to unlock encrypted memory and chat history</string>
+    <string name="lock_unlock_button">Unlock with Biometrics or PIN</string>
+</resources>
